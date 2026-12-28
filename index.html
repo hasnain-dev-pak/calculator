@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="index.js" defer></script>
+     <div id="calholder">
+        <div id="calculator">
+            <input id="bar" type="text" aria-label="Calculator display" readonly>
+            <table>
+                <tbody>
+                    <tr>
+                        <td><button onclick="cleardisplay()" class="operator-btn" type="button">C</button></td>
+                        <td><button onclick="appendtodisplay('÷')" class="operator-btn" type="button">÷</button></td>
+                        <td><button onclick="appendtodisplay('×')" class="operator-btn" type="button">×</button></td>
+                        <td><button onclick="appendtodisplay('−')" class="operator-btn" type="button">−</button></td>
+                    </tr>
+                    <tr>
+                        <td><button onclick="appendtodisplay('7')" type="button">7</button></td>
+                        <td><button onclick="appendtodisplay('8')" type="button">8</button></td>
+                        <td><button onclick="appendtodisplay('9')" type="button">9</button></td>
+                        <td><button onclick="appendtodisplay('+')" class="operator-btn" type="button">+</button></td>
+                    </tr>
+                    <tr>
+                        <td><button onclick="appendtodisplay('4')" type="button">4</button></td>
+                        <td><button onclick="appendtodisplay('5')" type="button">5</button></td>
+                        <td><button onclick="appendtodisplay('6')" type="button">6</button></td>
+                        <td><button onclick="calculate()" class="operator-btn" type="button">=</button></td>
+                    </tr>
+                    <tr>
+                        <td><button onclick="appendtodisplay('1')" type="button">1</button></td>
+                        <td><button onclick="appendtodisplay('2')" type="button">2</button></td>
+                        <td><button onclick="appendtodisplay('3')" type="button">3</button></td>
+                        <td><button onclick="appendtodisplay('0')" type="button">0</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+
+        </div>
+
+     </div>
+    
+</body>
+</html>
